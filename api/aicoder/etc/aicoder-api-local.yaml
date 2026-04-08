@@ -1,0 +1,9 @@
+Name: aicoder-api
+Host: 0.0.0.0
+Port: 23987
+DataSource: ai-coder:xxxx@tcp(localhost:3306)/ai-coder?parseTime=true&loc=Local
+Redis:
+- Host: localhost:6379
+  Type: node
+  Pass: xxxxx
+  Weight: 100
